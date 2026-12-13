@@ -167,6 +167,18 @@
    "h": 1760,
    "thumbW": 400,
    "thumbH": 512
+  },
+  {
+   "id": "photo15",
+   "src": "photo15.jpg",
+   "orig": "orig/photo15.jpg",
+   "full": "full/photo15.webp",
+   "mid": "mid/photo15.webp",
+   "thumb": "thumb/photo15.webp",
+   "w": 1312,
+   "h": 1632,
+   "thumbW": 412,
+   "thumbH": 512
   }
  ]
 }
