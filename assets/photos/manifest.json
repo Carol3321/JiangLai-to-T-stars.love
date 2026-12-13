@@ -1,0 +1,172 @@
+{
+ "photos": [
+  {
+   "id": "photo01",
+   "src": "photo01.jpg",
+   "orig": "orig/photo01.jpg",
+   "full": "full/photo01.webp",
+   "mid": "mid/photo01.webp",
+   "thumb": "thumb/photo01.webp",
+   "w": 1344,
+   "h": 1792,
+   "thumbW": 384,
+   "thumbH": 512
+  },
+  {
+   "id": "photo02",
+   "src": "photo02.jpg",
+   "orig": "orig/photo02.jpg",
+   "full": "full/photo02.webp",
+   "mid": "mid/photo02.webp",
+   "thumb": "thumb/photo02.webp",
+   "w": 1344,
+   "h": 1792,
+   "thumbW": 384,
+   "thumbH": 512
+  },
+  {
+   "id": "photo03",
+   "src": "photo03.jpg",
+   "orig": "orig/photo03.jpg",
+   "full": "full/photo03.webp",
+   "mid": "mid/photo03.webp",
+   "thumb": "thumb/photo03.webp",
+   "w": 1344,
+   "h": 1792,
+   "thumbW": 384,
+   "thumbH": 512
+  },
+  {
+   "id": "photo04",
+   "src": "photo04.jpg",
+   "orig": "orig/photo04.jpg",
+   "full": "full/photo04.webp",
+   "mid": "mid/photo04.webp",
+   "thumb": "thumb/photo04.webp",
+   "w": 1344,
+   "h": 1792,
+   "thumbW": 384,
+   "thumbH": 512
+  },
+  {
+   "id": "photo05",
+   "src": "photo05.jpg",
+   "orig": "orig/photo05.jpg",
+   "full": "full/photo05.webp",
+   "mid": "mid/photo05.webp",
+   "thumb": "thumb/photo05.webp",
+   "w": 1206,
+   "h": 1734,
+   "thumbW": 356,
+   "thumbH": 512
+  },
+  {
+   "id": "photo06",
+   "src": "photo06.jpg",
+   "orig": "orig/photo06.jpg",
+   "full": "full/photo06.webp",
+   "mid": "mid/photo06.webp",
+   "thumb": "thumb/photo06.webp",
+   "w": 1206,
+   "h": 1174,
+   "thumbW": 512,
+   "thumbH": 498
+  },
+  {
+   "id": "photo07",
+   "src": "photo07.jpg",
+   "orig": "orig/photo07.jpg",
+   "full": "full/photo07.webp",
+   "mid": "mid/photo07.webp",
+   "thumb": "thumb/photo07.webp",
+   "w": 1206,
+   "h": 1724,
+   "thumbW": 358,
+   "thumbH": 512
+  },
+  {
+   "id": "photo08",
+   "src": "photo08.jpg",
+   "orig": "orig/photo08.jpg",
+   "full": "full/photo08.webp",
+   "mid": "mid/photo08.webp",
+   "thumb": "thumb/photo08.webp",
+   "w": 1187,
+   "h": 1601,
+   "thumbW": 380,
+   "thumbH": 512
+  },
+  {
+   "id": "photo09",
+   "src": "photo09.jpg",
+   "orig": "orig/photo09.jpg",
+   "full": "full/photo09.webp",
+   "mid": "mid/photo09.webp",
+   "thumb": "thumb/photo09.webp",
+   "w": 1194,
+   "h": 1718,
+   "thumbW": 356,
+   "thumbH": 512
+  },
+  {
+   "id": "photo10",
+   "src": "photo10.jpg",
+   "orig": "orig/photo10.jpg",
+   "full": "full/photo10.webp",
+   "mid": "mid/photo10.webp",
+   "thumb": "thumb/photo10.webp",
+   "w": 1206,
+   "h": 1722,
+   "thumbW": 359,
+   "thumbH": 512
+  },
+  {
+   "id": "photo11",
+   "src": "photo11.jpg",
+   "orig": "orig/photo11.jpg",
+   "full": "full/photo11.webp",
+   "mid": "mid/photo11.webp",
+   "thumb": "thumb/photo11.webp",
+   "w": 1206,
+   "h": 1693,
+   "thumbW": 365,
+   "thumbH": 512
+  },
+  {
+   "id": "photo12",
+   "src": "photo12.jpg",
+   "orig": "orig/photo12.jpg",
+   "full": "full/photo12.webp",
+   "mid": "mid/photo12.webp",
+   "thumb": "thumb/photo12.webp",
+   "w": 1206,
+   "h": 1548,
+   "thumbW": 399,
+   "thumbH": 512
+  },
+  {
+   "id": "photo13",
+   "src": "photo13.jpg",
+   "orig": "orig/photo13.jpg",
+   "full": "full/photo13.webp",
+   "mid": "mid/photo13.webp",
+   "thumb": "thumb/photo13.webp",
+   "w": 1376,
+   "h": 1760,
+   "thumbW": 400,
+   "thumbH": 512
+  },
+  {
+   "id": "photo14",
+   "src": "photo14.jpg",
+   "orig": "orig/photo14.jpg",
+   "full": "full/photo14.webp",
+   "mid": "mid/photo14.webp",
+   "thumb": "thumb/photo14.webp",
+   "w": 1376,
+   "h": 1760,
+   "thumbW": 400,
+   "thumbH": 512
+  }
+ ]
+}
