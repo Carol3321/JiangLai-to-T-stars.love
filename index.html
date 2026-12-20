@@ -62,7 +62,7 @@ body { margin: 0; overflow: hidden; background-color: #000; font-family: 'Times 
 @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
 
 h1 {
- color: #fceea7; margin: 0; font-weight: 400;
+ color: #fceea7; margin: 0; font-weight: 700;
  /* 「予 T 满目星河」≈ 6.8em 宽（5 汉字 + 1 拉丁字母 + 2 空格），
     按此反推字号，保证手机上整行放得下、不会被裁 */
  font-size: min(52px, calc((100vw - 44px) / 6.8));
@@ -72,7 +72,7 @@ h1 {
  text-shadow: 0 0 50px rgba(252, 238, 167, 0.6);
  background: linear-gradient(to bottom, #fff, #eebb66);
  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
- font-family: 'Cinzel', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Times New Roman', serif;
+ font-family: Georgia, 'Times New Roman', 'Source Han Serif SC', 'Noto Serif SC', 'Noto Serif CJK SC', 'Songti SC', 'STSong', SimSun, serif;
  opacity: 0.9;
  transition: opacity 0.5s ease;
 }
@@ -90,7 +90,7 @@ h1 .emoji {
 /* 标题下方的副标题：比主标题细、字距放宽，不抢主标题的分量 */
 .subtitle {
  margin-top: 10px;
- font-family: 'Cinzel', Georgia, 'Times New Roman', serif;
+ font-family: Georgia, 'Times New Roman', serif;
  font-size: clamp(13px, 3.6vw, 22px);
  font-weight: 400;
  letter-spacing: 0.22em;
@@ -523,8 +523,7 @@ h1 .emoji {
  </div>
 </div>
 
-<script>window.PHOTO_RANDOM = true;</script>
-<script type="module" src="assets/bundle.js?v=20261213k"></script>
+<script type="module" src="assets/bundle.js?v=20261220a"></script>
 <script>
 // ---------------- 手势教程 ----------------
 (() => {
