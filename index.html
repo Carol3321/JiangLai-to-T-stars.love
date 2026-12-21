@@ -87,6 +87,21 @@ h1 .emoji {
  vertical-align: -0.02em;
 }
 
+/* 主标题上方的英文眉题：Merry Christmas，沿用标题的金色渐变，字号更小、字距放宽 */
+.eyebrow {
+ margin-bottom: 12px;
+ font-family: Georgia, 'Times New Roman', 'Source Han Serif SC', 'Noto Serif SC', serif;
+ font-size: clamp(13px, 3.4vw, 21px);
+ font-weight: 700;
+ letter-spacing: 0.28em;
+ margin-right: -0.28em;      /* 抵消末字后的字距，保证视觉居中 */
+ white-space: nowrap;
+ background: linear-gradient(to bottom, #fff6d5, #eebb66 60%, #c99a3a);
+ -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+ filter: drop-shadow(0 0 18px rgba(255, 217, 102, 0.35));
+ opacity: 0.95;
+}
+
 /* 标题下方的副标题：比主标题细、字距放宽，不抢主标题的分量 */
 .subtitle {
  margin-top: 10px;
@@ -424,6 +439,7 @@ h1 .emoji {
 <div id="canvas-container"></div>
 
 <div id="ui-layer">
+ <div class="eyebrow">Merry Christmas</div>
  <h1>予 T 满目星河</h1>
  <div class="subtitle">My Dearest T</div>
 
